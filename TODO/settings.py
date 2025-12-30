@@ -38,7 +38,10 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'user_app',
-    'task_app'
+    'task_app',
+    'rest_framework',
+    'new_todoapp',
+    'rest_framework.authtoken'
 ]
 
 MIDDLEWARE = [

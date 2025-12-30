@@ -18,6 +18,7 @@ from django.contrib import admin
 from django.urls import path
 from user_app.views import *
 from task_app.views import *
+from new_todoapp.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -30,6 +31,11 @@ urlpatterns = [
     path("",BaseView.as_view(),name="home"),
     path('task_delete/<int:pk>',TaskDeleteView.as_view(),name="task_delete"),
     path('task_complete/<int:pk>',TaskCompleteView.as_view(),name="complete"),
-    path('search/',TaskSearchView.as_view(),name="task_search")
+    path('search/',TaskSearchView.as_view(),name="task_search"),
+    path('todo_register/',UserregisterView.as_view(),name="register"),
+    path('todo_login/',UserLoginView.as_view()),
+    path('add_list/',TaskAddListView.as_view()),
+    path('todo_retrieve/<int:pk>',TaskRetrieveUpdateDeleteView.as_view()),
+   
 
 ]
